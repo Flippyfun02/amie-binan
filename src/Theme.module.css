@@ -1,0 +1,14 @@
+.navLink {
+    font-weight: 600;
+    text-decoration: none;
+    color: var(--mantine-color-dark-9);
+}
+
+.navLink:hover {
+    color: var(--mantine-color-red-5);
+    text-decoration: none;
+}
+
+.card:hover {
+    box-shadow: 0 0 0 1px var(--mantine-color-red-5);
+}
