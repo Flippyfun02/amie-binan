@@ -128,8 +128,10 @@ export function ProjectCard({ project }: { project: ProjectProps }) {
                                         href={project.url}
                                         target="_blank"
                                     >
-                                        <IconExternalLink />
-                                        View Live Demo
+                                        <Group gap="xs">
+                                            <IconExternalLink />
+                                            View Live Demo
+                                        </Group>
                                     </Button>
                                 )}
                             </Group>
