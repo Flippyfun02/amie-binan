@@ -59,6 +59,7 @@ export const projects: ProjectProps[] = [
         description: "Upcoming internship focused on software development. Will be contributing to real-world projects and gaining hands-on experience with industry best practices",
         skills: ["Python", "FastAPI", "HTML", "JavaScript", "CSS", "Render"],
         url: "https://milk-it.onrender.com/",
+        repo: "https://github.com/Flippyfun02/milk-it",
         features: ["Web Scraper for Recipes", "Dynamic Grocery List Management"]
     },
     {

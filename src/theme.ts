@@ -30,13 +30,14 @@ const variantColorResolver: VariantColorsResolver = (input) => {
         return {
             ...defaultResolvedColors,
             background: 'var(--mantine-color-gray-1)',
-            color: 'black'
+            color: 'var(--mantine-color-black)'
         }
     }
 
     if (input.variant === 'subtle') {
         return {
             ...defaultResolvedColors,
+            color: 'var(--mantine-color-black)',
             hover: 'rgba(0,0,0,0.05)',
         }
     }
@@ -44,7 +45,7 @@ const variantColorResolver: VariantColorsResolver = (input) => {
     if (input.variant === 'black') {
         return {
             ...defaultResolvedColors,
-            background: 'black',
+            background: input.theme.colors.neutral[9],
             color: 'white',
             hover: 'var(--mantine-color-neutral-8)',
         }
@@ -99,7 +100,7 @@ export const theme = createTheme({
             "#1a1815"
         ],
     },
-    black: "neutral.7",
+    black: "neutral.9",
     primaryColor: 'red',
     primaryShade: 5,
     defaultRadius: 'md',

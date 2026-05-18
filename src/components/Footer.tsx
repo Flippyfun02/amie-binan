@@ -1,14 +1,15 @@
-import {IconMail, IconBrandLinkedin, IconBrandGithub, IconBrandYoutube} from '@tabler/icons-react';
-import {ActionIcon, Container, Group, Divider, Text} from '@mantine/core';
+import { IconMail, IconBrandLinkedin, IconBrandGithub, IconMailCheck} from '@tabler/icons-react';
+import { ActionIcon, Stack, Group, Divider, Text, CopyButton, Tooltip } from '@mantine/core';
+
 
 export function Footer() {
     return (
-        <div>
+        <>
             <Divider />
-            <Container py="xl">
-                <Group grow justify="space-between">
+            <Stack py="xl" px="4rem">
+                <Group justify="space-between">
                     <Text c="dimmed">
-                        © 2026 Amie Binan. Built with React and Mantine.
+                        © 2026 Amie Binan. Built with React and Mantine. Photo from Unsplash.
                     </Text>
                     <Group gap={0} justify="flex-end" wrap="nowrap">
                         <ActionIcon
@@ -33,17 +34,18 @@ export function Footer() {
                         >
                             <IconBrandGithub size={24} stroke={1.5} />
                         </ActionIcon>
-                        <ActionIcon
-                            size="lg"
-                            color="gray"
-                            variant="subtle"
-                            aria-label="Instagram"
-                        >
-                            <IconMail size={24} stroke={1.5} />
-                        </ActionIcon>
+                        <CopyButton value="amiebinan@gmail.com" timeout={2000}>
+                            {({ copied, copy }) => (
+                                <Tooltip label={copied ? 'Copied' : 'Copy'} withArrow position="right">
+                                    <ActionIcon color={copied ? 'var(--mantine-color-red-5)' : 'var(--mantine-color-black)'} size="lg" variant="subtle" onClick={copy}>
+                                        {copied ? <IconMailCheck size={24} stroke={1.5}/> : <IconMail size={24} stroke={1.5}/>}
+                                    </ActionIcon>
+                                </Tooltip>
+                            )}
+                        </CopyButton>
                     </Group>
                 </Group>
-            </Container>
-        </div>
+            </Stack>
+        </>
     );
 }
