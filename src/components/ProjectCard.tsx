@@ -66,14 +66,14 @@ export function ProjectCard({ project }: { project: ProjectProps }) {
                             )}
                             <Stack gap="sm">
                                 <Title order={4} pl="sm" style={{ borderLeft: '4px solid var(--mantine-color-red-5)' }}>
-                                    About
+                                    About This Project
                                 </Title>
                                 <Text>{project.description}</Text>
                             </Stack>
 
                             <Stack gap="sm">
                                 <Title order={4} pl="sm" style={{ borderLeft: '4px solid var(--mantine-color-red-5)' }}>
-                                    Features
+                                    Key Features
                                 </Title>
                                 <List>
                                     {project.features.map((item, index) => (
@@ -85,28 +85,14 @@ export function ProjectCard({ project }: { project: ProjectProps }) {
                                 <Title order={4} pl="sm" style={{ borderLeft: '4px solid var(--mantine-color-red-5)' }}>
                                     Skills
                                 </Title>
-                                <OverflowList
-                                    data={project.skills}
-                                    gap={4}
-                                    renderItem={(item, index) => <Badge variant="secondary" size="lg" key={index}>{item}</Badge>}
-                                    renderOverflow={(items) => (
-                                        <Center>
-                                            <HoverCard>
-                                                <HoverCard.Target>
-                                                    <Badge variant="secondary" size="lg">+{items.length} more</Badge>
-                                                </HoverCard.Target>
-                                                <HoverCard.Dropdown>
-                                                    {items.map((item, index) => (
-                                                        <div key={index}>{item}</div>
-                                                    ))}
-                                                </HoverCard.Dropdown>
-                                            </HoverCard>
-                                        </Center>
-                                    )}
-                                />
+                                <Group>
+                                    {project.skills.map((item, index) => (
+                                        <Badge variant="secondary" size="lg" key={index}>{item}</Badge>
+                                    ))}
+                                </Group>
                             </Stack>
 
-                            <Group>
+                            <Group mt="sm">
                                 { project.repo && (
                                     <Button
                                         size="sm"
@@ -168,7 +154,7 @@ export function ProjectCard({ project }: { project: ProjectProps }) {
                             </ActionIcon>
                         )}
                     </Group>
-                    <Text size="sm" c="dimmed">{project.description}</Text>
+                    <Text size="sm" c="dimmed" lineClamp={2}>{project.description}</Text>
                     <OverflowList
                         data={project.skills}
                         gap={4}
