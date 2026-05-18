@@ -41,6 +41,15 @@ const variantColorResolver: VariantColorsResolver = (input) => {
         }
     }
 
+    if (input.variant === 'black') {
+        return {
+            ...defaultResolvedColors,
+            background: 'black',
+            color: 'white',
+            hover: 'var(--mantine-color-neutral-8)',
+        }
+    }
+
     return defaultResolvedColors;
 };
 

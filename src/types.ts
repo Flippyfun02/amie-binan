@@ -15,4 +15,7 @@ export type ProjectProps = {
     description: string,
     skills: string[],
     url?: string,
+    repo?: string,
+    features: string[],
+    organization?: string,
 }

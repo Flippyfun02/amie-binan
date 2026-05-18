@@ -50,6 +50,8 @@ export const projects: ProjectProps[] = [
         description: "Upcoming internship focused on software development. Will be contributing to real-world projects and gaining hands-on experience with industry best practices",
         skills: ["TypeScript", "PERN Stack", "Supabase", "Prisma ORM", "Agile", "Mantine", "Render", "Groq"],
         url: "https://hanover-ibank.onrender.com/",
+        features: ["Content Management System"],
+        organization: "CS 3733 Software Engineering (in collaboration with Hanover Insurance)"
     },
     {
         image: "projects/milk-it.png",
@@ -57,11 +59,14 @@ export const projects: ProjectProps[] = [
         description: "Upcoming internship focused on software development. Will be contributing to real-world projects and gaining hands-on experience with industry best practices",
         skills: ["Python", "FastAPI", "HTML", "JavaScript", "CSS", "Render"],
         url: "https://milk-it.onrender.com/",
+        features: ["Web Scraper for Recipes", "Dynamic Grocery List Management"]
     },
     {
         title: "Rate My Dorm",
         description: "Upcoming internship focused on software development. Will be contributing to real-world projects and gaining hands-on experience with industry best practices",
         skills: ["Python", "FastAPI", "HTML", "JavaScript", "CSS", "Railway"],
         // url: "https://milk-it.onrender.com/",
+        features: ["Dorm Rating System", "Search"],
+        organization: "GoatHacks 2026"
     },
 ]

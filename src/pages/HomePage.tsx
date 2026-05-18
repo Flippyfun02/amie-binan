@@ -12,7 +12,8 @@ import {
 } from "@mantine/core";
 import {IconMail, IconBrandGithub, IconSchool, IconBriefcase} from "@tabler/icons-react";
 import { experiences, projects, techStack, courses } from "../information/info.ts"
-import { ExperienceCard, ProjectCard } from "../components/Cards.tsx"
+import { ExperienceCard } from "../components/ExperienceCard.tsx"
+import { ProjectCard } from "../components/ProjectCard.tsx"
 
 const Section = ({ children, bg, id }: {
     children?: React.ReactNode,
@@ -148,12 +149,12 @@ export function HomePage() {
             </Section>
             <Section id="skills">
                 <Title>Skills & <span style={{ color: 'var(--mantine-color-red-5)' }}>Technologies</span></Title>
-                <SimpleGrid cols={{ base: 1, md: 3}}>
+                <SimpleGrid cols={{ base: 1, md: 3}} verticalSpacing={{ base: 'xl', md: 'md' }}>
                     <Stack>
                         <Title order={3} pl="sm" style={{ borderLeft: '4px solid var(--mantine-color-red-5)' }}>
                             Programming Languages
                         </Title>
-                        <Group>
+                        <Group gap="sm">
                             {techStack.languages.map((item) => (
                                 <Badge variant="secondary" size="lg">{item}</Badge>
                             ))}
@@ -163,7 +164,7 @@ export function HomePage() {
                         <Title order={3} pl="sm" style={{ borderLeft: '4px solid var(--mantine-color-red-5)' }}>
                             Frameworks & Libraries
                         </Title>
-                        <Group>
+                        <Group gap="sm">
                             {techStack.frameworks.map((item) => (
                                 <Badge variant="secondary" size="lg">{item}</Badge>
                             ))}
@@ -173,7 +174,7 @@ export function HomePage() {
                         <Title order={3} pl="sm" style={{ borderLeft: '4px solid var(--mantine-color-red-5)' }}>
                             Tools & Technologies
                         </Title>
-                        <Group>
+                        <Group gap="sm">
                             {techStack.technologies.map((item) => (
                                 <Badge variant="secondary" size="lg">{item}</Badge>
                             ))}

@@ -10,5 +10,5 @@
 }
 
 .card:hover {
-    box-shadow: 0 0 0 1px var(--mantine-color-red-5);
+    border: 1px solid var(--mantine-color-red-5);
 }
