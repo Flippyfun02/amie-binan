@@ -8,12 +8,15 @@ import {
     Group,
     Divider,
     Paper,
-    SimpleGrid, Card,
+    SimpleGrid,
+    Card,
+    Image,
 } from "@mantine/core";
 import {IconMail, IconBrandGithub, IconSchool, IconBriefcase} from "@tabler/icons-react";
 import { experiences, projects, techStack, courses } from "../information/info.ts"
-import { ExperienceCard } from "../components/ExperienceCard.tsx"
-import { ProjectCard } from "../components/ProjectCard.tsx"
+import { ExperienceCard } from "../components/ExperienceCard"
+import { ProjectCard } from "../components/ProjectCard"
+import { EmailForm } from "../components/EmailForm"
 
 const Section = ({ children, bg, id }: {
     children?: React.ReactNode,
@@ -46,7 +49,6 @@ export function HomePage() {
                     zIndex: 0,
                 }} />
 
-                {/* Content layer */}
                 <Stack
                     justify="center"
                     style={{
@@ -68,7 +70,11 @@ export function HomePage() {
                         knowledge in real-world projects.
                     </Text>
                     <Group gap="xs">
-                        <Button size="lg">
+                        <Button
+                            size="lg"
+                            component="a"
+                            href="#connect"
+                        >
                             <Group gap="xs">
                                 <IconMail stroke={2} />
                                 Get in Touch
@@ -189,6 +195,30 @@ export function HomePage() {
                         <Card withBorder>{course}</Card>
                     ))}
                 </SimpleGrid>
+            </Section>
+            <Section id="connect" bg="gray.1">
+                <Title>Let's <span style={{ color: 'var(--mantine-color-red-5)' }}>Connect</span></Title>
+                <SimpleGrid spacing="xl" cols={{ base: 1, sm: 2 }} style={{ alignItems: 'stretch', gridAutoRows: '1fr' }}>
+                    <Stack>
+                        <Text>I'm always open to discussing new opportunities and projects!</Text>
+                        <EmailForm />
+                    </Stack>
+                    <div style={{ background: 'white', position: 'relative' }}>
+                        <Image
+                            src="baby.jpg"
+                            radius="md"
+                            h="100%"
+                            style={{
+                                position: 'absolute',
+                                inset: 0,
+                                objectFit: 'cover',
+                                filter: 'grayscale(100%) contrast(0.9) brightness(1.2)',
+                                opacity: '0.9',
+                            }}
+                        />
+                    </div>
+                </SimpleGrid>
+
             </Section>
         </>
     )
