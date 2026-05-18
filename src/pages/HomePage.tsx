@@ -98,7 +98,15 @@ export function HomePage() {
             </Box>
             <Section id="about">
                 <Title>About <span style={{ color: 'var(--mantine-color-red-5)' }}>Me</span></Title>
-                <Group gap="xl" grow>
+                <Group>
+                    <Badge size="md" variant="light">New York Metropolitan Area</Badge>
+                    <Badge size="md" variant="light">amiebinan@gmail.com</Badge>
+                </Group>
+                <SimpleGrid
+                    cols={{ base: 1, sm: 2 }}
+                    spacing={{ base: 10, md: 'xl' }}
+                    verticalSpacing={{ base: 'md', md: 'xl' }}
+                >
                     <Stack>
                         <Text>
                             I'm currently pursuing a degree in Computer Science at Worcester Polytechnic Institute.
@@ -133,7 +141,7 @@ export function HomePage() {
                             </Group>
                         </Paper>
                     </Stack>
-                </Group>
+                </SimpleGrid>
             </Section>
             <Section id="experience">
                 <Title c="red">Experience</Title>

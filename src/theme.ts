@@ -112,5 +112,14 @@ export const theme = createTheme({
                 root: classes.card,
             },
         },
+        AppShell: {
+            styles: {
+                header: {
+                    background: 'rgba(255, 255, 255, 0.7)',
+                    backdropFilter: 'blur(7px)',
+                    borderBottom: '1px solid var(--mantine-color-gray-1)',
+                },
+            },
+        },
     },
 })
