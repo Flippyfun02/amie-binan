@@ -34,9 +34,9 @@ export function ProjectCard({ project }: { project: ProjectProps }) {
             >
                 <Modal.Overlay backgroundOpacity={0.55} blur={7} />
                 <Modal.Content p="md" style={{ overflow: 'hidden' }}>
-                    <Modal.Header align="flex-start" style={{ borderBottom: "1px solid var(--mantine-color-gray-1)" }}>
+                    <Modal.Header style={{ align: "flex-start", borderBottom: "1px solid var(--mantine-color-gray-1)" }}>
                         <Modal.Title>
-                            <Title order={3}>{project.title}</Title>
+                            <Text size="1.375rem" fw={600} mb="xs">{project.title}</Text>
                             <Text size="sm" c="dimmed">{project.organization ?? "Personal"}</Text>
                         </Modal.Title>
                         <Modal.CloseButton />
@@ -57,9 +57,8 @@ export function ProjectCard({ project }: { project: ProjectProps }) {
                                     bg="red.0"
                                     w="100%"
                                     h="35vh"
-                                    radius="md"
                                     mx="auto"
-                                    style={{ border: '1px solid var(--mantine-color-gray-2)' }}
+                                    style={{ border: '1px solid var(--mantine-color-gray-2)', borderRadius: 'var(--mantine-radius-md)' }}
                                 >
                                     <IconCode stroke={2} size={100} color="var(--mantine-color-red-5)" />
                                 </Center>

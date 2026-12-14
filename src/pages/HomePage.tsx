@@ -170,7 +170,7 @@ export function HomePage() {
                         </Title>
                         <Group gap="sm">
                             {techStack.languages.map((item) => (
-                                <Badge variant="secondary" size="lg">{item}</Badge>
+                                <Badge variant="secondary" size="lg" key={item}>{item}</Badge>
                             ))}
                         </Group>
                     </Stack>
@@ -180,7 +180,7 @@ export function HomePage() {
                         </Title>
                         <Group gap="sm">
                             {techStack.frameworks.map((item) => (
-                                <Badge variant="secondary" size="lg">{item}</Badge>
+                                <Badge variant="secondary" size="lg" key={item}>{item}</Badge>
                             ))}
                         </Group>
                     </Stack>
@@ -190,7 +190,7 @@ export function HomePage() {
                         </Title>
                         <Group gap="sm">
                             {techStack.technologies.map((item) => (
-                                <Badge variant="secondary" size="lg">{item}</Badge>
+                                <Badge variant="secondary" size="lg" key={item}>{item}</Badge>
                             ))}
                         </Group>
                     </Stack>
@@ -200,7 +200,7 @@ export function HomePage() {
                 <Title>Relevant <span style={{ color: 'var(--mantine-color-red-5)' }}>Coursework</span></Title>
                 <SimpleGrid cols={{ base: 1, sm: 3 }}>
                     {courses.map((course) => (
-                        <Card withBorder>{course}</Card>
+                        <Card withBorder key={course}>{course}</Card>
                     ))}
                 </SimpleGrid>
             </Section>
